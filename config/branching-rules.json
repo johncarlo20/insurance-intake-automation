@@ -1,0 +1,74 @@
+{
+  "ineligibleStates": {
+    "auto": ["AK", "HI"],
+    "commercial": ["AK"]
+  },
+  "riskRules": [
+    {
+      "line": "auto",
+      "field": "age",
+      "op": "lt",
+      "value": 25,
+      "tier": "elevated",
+      "reason": "Auto applicant under 25"
+    },
+    {
+      "line": "auto",
+      "field": "riskFactors.atFaultAccidents",
+      "op": "gte",
+      "value": 2,
+      "tier": "high",
+      "reason": "Two or more at-fault accidents"
+    },
+    {
+      "line": "auto",
+      "field": "riskFactors.dui",
+      "op": "truthy",
+      "tier": "high",
+      "reason": "DUI on record"
+    },
+    {
+      "line": "life",
+      "field": "age",
+      "op": "gt",
+      "value": 70,
+      "tier": "elevated",
+      "reason": "Life applicant over 70"
+    },
+    {
+      "line": "life",
+      "field": "riskFactors.tobaccoUse",
+      "op": "truthy",
+      "tier": "elevated",
+      "reason": "Tobacco use disclosed"
+    },
+    {
+      "line": "home",
+      "field": "riskFactors.priorClaims",
+      "op": "gte",
+      "value": 3,
+      "tier": "high",
+      "reason": "Three or more prior property claims"
+    },
+    {
+      "line": "commercial",
+      "field": "coverage.requestedLimit",
+      "op": "gt",
+      "value": 2000000,
+      "tier": "elevated",
+      "reason": "Requested limit over $2M needs underwriter review"
+    }
+  ],
+  "queues": {
+    "auto": "auto-team",
+    "home": "property-team",
+    "life": "life-team",
+    "commercial": "commercial-underwriting"
+  },
+  "followUpDays": {
+    "standard": 3,
+    "elevated": 2,
+    "high": 1,
+    "decline": 0
+  }
+}

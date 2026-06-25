@@ -1,0 +1,32 @@
+{
+  "name": "insurance-intake-automation",
+  "version": "1.0.0",
+  "description": "Self-hosted Jotform -> n8n -> CRM insurance intake automation. Sample reference architecture.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "simulate": "node --loader ts-node/esm scripts/simulate.ts",
+    "test": "node --loader ts-node/esm --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "n8n",
+    "make.com",
+    "jotform",
+    "insurance",
+    "intake",
+    "automation",
+    "crm",
+    "workflow",
+    "hipaa"
+  ],
+  "author": "John Saliva",
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "normalized": {
+    "submissionId": "SAMPLE-AUTO-0001",
+    "formId": "240000000000001",
+    "submittedAt": "2026-01-15T14:32:00Z",
+    "lineOfBusiness": "auto",
+    "applicant": {
+      "firstName": "Jordan",
+      "lastName": "Avery",
+      "email": "jordan.avery@example.com",
+      "phone": "5550101234",
+      "state": "TX",
+      "dob": "2003-06-20"
+    },
+    "coverage": {
+      "vehicleYear": 2021,
+      "requestedDeductible": 500
+    },
+    "riskFactors": {
+      "atFaultAccidents": 2,
+      "dui": false
+    }
+  }
+}

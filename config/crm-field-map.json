@@ -1,0 +1,19 @@
+{
+  "_comment": "Maps normalized intake fields to CRM properties. Swap the right-hand CRM names per CRM (HubSpot internal names shown). upsertKeyField dedupes contacts.",
+  "contact": {
+    "firstname": "applicant.firstName",
+    "lastname": "applicant.lastName",
+    "email": "applicant.email",
+    "phone": "applicant.phone",
+    "state": "applicant.state",
+    "date_of_birth": "applicant.dob"
+  },
+  "deal": {
+    "dealname": "submissionId",
+    "line_of_business": "lineOfBusiness",
+    "risk_tier": "riskTier",
+    "assigned_queue": "assignedQueue",
+    "intake_date": "submittedAt"
+  },
+  "upsertKeyField": "applicant.email"
+}

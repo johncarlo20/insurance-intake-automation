@@ -1,0 +1,23 @@
+{
+  "normalized": {
+    "submissionId": "SAMPLE-LIFE-0002",
+    "formId": "240000000000001",
+    "submittedAt": "2026-01-16T09:05:00Z",
+    "lineOfBusiness": "life",
+    "applicant": {
+      "firstName": "Morgan",
+      "lastName": "Reese",
+      "email": "morgan.reese@example.com",
+      "phone": "5550105678",
+      "state": "FL",
+      "dob": "1950-02-11"
+    },
+    "coverage": {
+      "requestedLimit": 500000,
+      "termYears": 20
+    },
+    "riskFactors": {
+      "tobaccoUse": true
+    }
+  }
+}
